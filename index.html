@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>T. R. Harikrishnan — Engineering Manager</title>
+  <title>T. R. Harikrishnan — Senior Engineering Manager</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
   <style>
@@ -467,6 +467,23 @@
       border: 1px solid rgba(255,255,255,0.08);
     }
 
+    .projects-subtitle {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--white);
+      margin: 3.5rem 0 1.5rem;
+    }
+    .project-link {
+      display: inline-block;
+      margin-top: 1.2rem;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--blue);
+      text-decoration: none;
+    }
+    .project-link:hover { color: var(--cyan); text-decoration: underline; }
+
     /* ── CONTACT ── */
     #contact {
       text-align: center;
@@ -556,7 +573,7 @@
   <div class="hero-glow"></div>
   <div class="hero-glow2"></div>
 
-  <div class="hero-eyebrow">// Engineering Manager · Chennai, India</div>
+  <div class="hero-eyebrow">// Senior Engineering Manager · Chennai, India</div>
 
   <h1 class="hero-name">
     Harikrishnan<br>
@@ -604,7 +621,7 @@
 
   <div class="about-grid">
     <div class="about-text">
-      <p>I'm a <strong>Software Engineering Manager</strong> with a full-stack background — from wiring up React UIs to designing cloud infrastructure on AWS and Azure. I started as a developer at iNautix/BNY Mellon, grew through senior engineering roles, and now lead a team at <strong>Optum</strong> delivering healthcare platforms used across the US.</p>
+      <p>I'm a <strong>Senior Manager of Software Engineering</strong> with a full-stack background — from wiring up React UIs to designing cloud infrastructure on AWS and Azure. I started as a developer at iNautix/BNY Mellon, grew through senior engineering roles, and now lead a team at <strong>Optum</strong> delivering healthcare platforms used across the US.</p>
       <p>My current focus is on <strong>AI-augmented engineering</strong> — integrating Copilot, LLM tooling, and prompt engineering into the daily workflow to make my team ship faster without sacrificing quality.</p>
       <p>Outside of work, I write poetry and sing. I believe the discipline of creative work makes you a sharper engineer.</p>
     </div>
@@ -651,10 +668,21 @@
 
     <div class="exp-item">
       <div class="exp-dot"></div>
-      <div class="exp-period">Jul 2023 – Present · 3 Years</div>
+      <div class="exp-period">Jul 2026 – Present</div>
+      <div class="exp-role">Senior Manager, Software Engineering</div>
+      <div class="exp-company">Optum</div>
+      <div class="exp-desc">Promoted to Senior Manager after three years leading the HCEP engineering team.</div>
+      <div class="exp-tags">
+        <span class="exp-tag">Engineering Management</span><span class="exp-tag">Team Leadership</span><span class="exp-tag">AI-Assisted Delivery</span>
+      </div>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-dot"></div>
+      <div class="exp-period">Jul 2023 – Jun 2026 · 3 yrs</div>
       <div class="exp-role">Manager, Software Engineering</div>
       <div class="exp-company">Optum</div>
-      <div class="exp-desc">Leading a team of 10 engineers on HCEP — a reusable Healthcare Engagement Platform consumed across Optum products. Driving architecture reviews, AI-assisted code review workflows (cutting cycle time ~30%), and mentoring the team on prompt engineering and Copilot integration.</div>
+      <div class="exp-desc">Led a team of 10 engineers on HCEP — a reusable Healthcare Engagement Platform consumed across Optum products. Drove architecture reviews, AI-assisted code review workflows (cutting cycle time ~30%), and mentored the team on prompt engineering and Copilot integration.</div>
       <div class="exp-tags">
         <span class="exp-tag">React</span><span class="exp-tag">Spring Boot</span><span class="exp-tag">AKS</span><span class="exp-tag">Docker</span><span class="exp-tag">Jenkins</span><span class="exp-tag">GitHub Copilot</span><span class="exp-tag">Team Leadership</span>
       </div>
@@ -866,6 +894,35 @@
     </div>
 
   </div>
+
+  <h3 class="projects-subtitle">Personal projects</h3>
+  <div class="projects-grid">
+
+    <div class="project-card">
+      <div class="project-header">
+        <h4 class="project-name">FinResolver</h4>
+        <div class="project-meta">Personal<br>Web app</div>
+      </div>
+      <div class="project-desc">Personal finance web app for tracking expenses, investments, loans and goals in one place. Includes FINOVA, an AI assistant that answers money questions and adds entries once you confirm them. User data is encrypted before it is stored.</div>
+      <div class="project-stack">
+        <span class="stack-item">JavaScript</span><span class="stack-item">Firebase</span><span class="stack-item">Firestore</span><span class="stack-item">Claude API</span><span class="stack-item">Chart.js</span><span class="stack-item">PWA</span>
+      </div>
+      <a href="https://finresolver.com" class="project-link" target="_blank" rel="noopener">finresolver.com ↗</a>
+    </div>
+
+    <div class="project-card">
+      <div class="project-header">
+        <h4 class="project-name">History Of</h4>
+        <div class="project-meta">Personal<br>YouTube + web</div>
+      </div>
+      <div class="project-desc">Weekly animated YouTube series on where everyday things come from, told from India's side: chai, shampoo, snakes &amp; ladders and more. The companion site adds sourced timelines, quizzes and 3D games made for tablets and classrooms.</div>
+      <div class="project-stack">
+        <span class="stack-item">JavaScript</span><span class="stack-item">Three.js</span><span class="stack-item">HTML/CSS</span><span class="stack-item">GitHub Pages</span><span class="stack-item">Python</span><span class="stack-item">2D Animation</span>
+      </div>
+      <a href="https://harikrish92.github.io/historyof/" class="project-link" target="_blank" rel="noopener">Visit the site ↗</a>
+    </div>
+
+  </div>
 </section>
 
 <!-- CONTACT -->
@@ -888,7 +945,7 @@
 
 <footer>
   <span>T. R. Harikrishnan · Chennai, India</span>
-  <span>Engineering Manager · Full-Stack · Cloud · AI</span>
+  <span>Senior Engineering Manager · Full-Stack · Cloud · AI</span>
 </footer>
 
 <script>
